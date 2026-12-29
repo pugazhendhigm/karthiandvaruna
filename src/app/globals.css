@@ -68,6 +68,20 @@
 }
 
 @media (max-width: 650px) {
+  .site-header {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .header-cta {
+    display: flex !important;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 10px;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
   .hero-content {
     transform: translateY(-34vh);
   }
@@ -83,6 +97,275 @@
 
   .hero-date {
     bottom: 30px;
+  }
+}
+
+/* Final all-screen responsive override */
+html,
+body,
+main {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+.section-pad,
+.details,
+.rsvp,
+.footer {
+  width: 100%;
+}
+
+@media (max-width: 650px) {
+  .site-header {
+    height: 68px;
+    padding: 0 5%;
+  }
+
+  .brand {
+    font-size: 26px;
+  }
+
+  .hero {
+    height: 92svh;
+    min-height: 620px;
+    max-height: 760px;
+    aspect-ratio: auto;
+    margin: 0;
+    padding-top: 68px;
+  }
+
+  .hero-image {
+    inset: 68px 0 -5%;
+    object-position: 54% center;
+  }
+
+  .hero-content {
+    transform: translateY(-22vh);
+    padding: 0 12px;
+  }
+
+  .hero h1 {
+    font-size: clamp(42px, 11vw, 72px);
+    line-height: .82;
+    letter-spacing: -2px;
+    white-space: nowrap;
+  }
+
+  .hero-content .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.7px;
+  }
+
+  .hero-date {
+    left: 50%;
+    bottom: 58px;
+    gap: 8px;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .scroll-cue {
+    left: 50%;
+    bottom: 18px;
+    transform: translateX(-50%);
+    font-size: 7px;
+  }
+
+  .section-pad {
+    padding: 82px 6%;
+  }
+
+  .intro {
+    min-height: auto;
+    padding-top: 92px;
+    padding-bottom: 92px;
+  }
+
+  .intro h2,
+  .details h2,
+  .dress h2,
+  .rsvp h2,
+  .footer h2 {
+    font-size: clamp(48px, 14vw, 68px);
+    line-height: .92;
+    letter-spacing: -1.5px;
+  }
+
+  .intro-copy,
+  .rsvp-heading > p,
+  .dress-copy > p {
+    font-size: 18px;
+  }
+
+  .intro .save-date-composition {
+    width: calc(100% - 12px);
+    margin-top: 52px;
+  }
+
+  .intro .save-date-card {
+    width: 100%;
+    padding: 42px 20px 36px;
+    outline-offset: 5px;
+  }
+
+  .intro .save-date-card p {
+    font-size: 17px;
+    line-height: 1.42;
+  }
+
+  .intro .save-date-card strong,
+  .intro .save-date-card b {
+    font-size: 27px;
+    letter-spacing: 1px;
+  }
+
+  .intro .save-date-card i {
+    font-size: 16px;
+  }
+
+  .intro .save-date-card small {
+    font-size: 10px;
+  }
+
+  .details-grid,
+  .rsvp-cards {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .detail-photo {
+    width: 100%;
+    height: 350px;
+  }
+
+  .event-card {
+    width: calc(100% - 24px);
+    margin: -26px 0 0 24px;
+    padding: 32px 24px;
+  }
+
+  .event-card h3 {
+    font-size: 52px;
+  }
+
+  .event-info b {
+    font-size: 11px;
+  }
+
+  .event-info span {
+    font-size: 10px;
+  }
+
+  .rsvp-cards {
+    gap: 18px;
+  }
+
+  .rsvp-card {
+    width: 100%;
+    min-height: 0;
+    padding: 34px 26px;
+  }
+
+  .rsvp-card h3 {
+    font-size: 52px;
+  }
+
+  .rsvp-whatsapp-card {
+    min-height: 330px;
+  }
+
+  .dress {
+    display: block;
+  }
+
+  .dress-copy {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .dress .swatches {
+    justify-content: center;
+  }
+
+  .footer {
+    padding: 76px 6% 20px;
+  }
+
+  .footer h2 {
+    font-size: clamp(60px, 18vw, 82px);
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+@media (min-width: 651px) and (max-width: 900px) {
+  .hero h1 {
+    font-size: clamp(72px, 11vw, 108px);
+  }
+
+  .hero-content {
+    transform: translateY(-28vh);
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-photo {
+    width: 82%;
+    height: 470px;
+  }
+
+  .event-card {
+    width: 76%;
+    margin: -55px 0 0 24%;
+  }
+
+  .rsvp-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+
+  .rsvp-card {
+    padding: 34px 28px;
+  }
+
+  .footer-bottom {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+  .hero h1 {
+    font-size: clamp(96px, 12vw, 135px);
+  }
+
+  .details-grid {
+    grid-template-columns: 1.05fr .95fr;
+  }
+
+  .rsvp-cards {
+    max-width: 950px;
+  }
+}
+
+@media (min-width: 1201px) {
+  .hero h1 {
+    font-size: clamp(130px, 12vw, 190px);
+  }
+
+  .intro .save-date-composition {
+    width: 520px;
   }
 }
 
