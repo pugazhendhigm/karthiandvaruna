@@ -2435,6 +2435,28 @@ body {
   line-height: 1.05;
 }
 
+.intro .save-date-card .invite-name {
+  display: block;
+  width: 100%;
+  margin: 7px 0;
+  color: #7e1f28 !important;
+  font-family: var(--font-display), serif !important;
+  font-size: clamp(26px, 5vw, 34px) !important;
+  font-weight: 600;
+  letter-spacing: clamp(3px, .8vw, 6px) !important;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.intro .save-date-card .invite-and {
+  margin: 0;
+  color: #8b3d32 !important;
+  font-family: var(--font-display), serif !important;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.2;
+}
+
 .site-header .brand-logo img {
   display: block;
   width: 100%;
@@ -2643,13 +2665,18 @@ body {
 }
 
 @media (max-width: 420px) {
-  .save-date-card p.bride-parents-line {
+  .save-date-card p.parents-line {
     width: 100%;
     max-width: 100%;
     padding: 0 5px;
     white-space: normal;
     overflow-wrap: break-word;
     text-wrap: balance;
+  }
+
+  .intro .save-date-card .invite-name {
+    font-size: clamp(23px, 7vw, 28px) !important;
+    letter-spacing: 3px !important;
   }
 }
 
@@ -2673,6 +2700,13 @@ body {
 @media (max-width: 650px) {
   .rsvp-actions {
     grid-template-columns: minmax(0, 280px);
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 650px) {
+  .rsvp-actions {
+    grid-template-columns: minmax(0, 280px);
   }
 
   .rsvp-actions .rsvp-button:last-child {
@@ -2682,6 +2716,24 @@ body {
 
   .intro .save-date-card .venue-script {
     font-size: 40px !important;
+  }
+}
+
+.rsvp-actions {
+  grid-template-columns: repeat(2, minmax(0, 240px));
+  max-width: 492px;
+}
+
+@media (max-width: 900px) and (min-width: 651px) {
+  .rsvp-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 492px;
+  }
+
+  .rsvp-actions .rsvp-button:last-child {
+    grid-column: auto;
+    width: 100%;
+    justify-self: stretch;
   }
 }
 
